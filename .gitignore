@@ -23,7 +23,10 @@ frontend/bun.lock
 backend/node_modules/
 backend/.env
 backend/.env.*
+!backend/.env.example
 backend/*.log
+backend/*.db
+backend/*.db-*
 
 # =========================
 # Global & Local Artifacts
